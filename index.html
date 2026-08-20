@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Мій сайт</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <aside class="side-menu" aria-label="Навігація сайтом">
+        <div class="side-menu-tab">☰</div>
+        <nav>
+            <a class="side-menu-title view-link is-active" href="#top" data-view-target="catalog">Каталог</a>
+            <a class="view-link" href="#keyboard-catalog" data-view-target="catalog">⌨ Клавіатури</a>
+            <a class="view-link" href="#mice" data-view-target="mice">🖱 Миші</a>
+            <a class="view-link" href="#headphones" data-view-target="headphones">🎧 Навушники</a>
+            <a class="view-link" href="#about" data-view-target="about">ⓘ Про сайт</a>
+        </nav>
+    </aside>
+
+    <main id="top" class="site-view is-active" data-view="catalog">
+        <h1>Переферія</h1>
+        <p>Ласкаво просимо на мій сайт пропериферійні пристрої!</p>
+
+        <label class="search-label" for="keyboard-search">Пошук клавіатури</label>
+        <div class="search-row">
+            <input id="keyboard-search" class="search-input" type="search" placeholder="Введіть назву клавіатури">
+            <button id="search-button" class="search-button" type="button">Пошук</button>
+        </div>
+        <p id="no-results" class="no-results" hidden>Клавіатуру не знайдено.</p>
+
+        <div id="keyboard-catalog">
+            <div class="image-bottom keyboard-item" tabindex="0" role="button" aria-label="Відкрити деталі клавіатури">
+                <img src="https://images.prom.ua/7402556014_w640_h640_klaviatura-usb-mehanichna.jpg" alt="Клавіатура USB механічна HATOR Hellyberry HK75 RGB White/Violet UA">
+                <div>
+                    <p class="product-name">Клавіатура USB механічна HATOR Hellyberry HK75 RGB White/Violet UA</p>
+                    <p class="product-details">Механічна клавіатура формату 75% з RGB-підсвічуванням, Hot-Swap, USB-підключенням і українською розкладкою.</p>
+                </div>
+            </div>
+
+            <div class="image-bottom keyboard-item" tabindex="0" role="button" aria-label="Відкрити деталі клавіатури">
+                <img src="https://www.ttt.ua/uploads/shop/products/main/1aea8341df147957a12b936017ac11be.jpg" alt="Клавіатура Hator Rockfall 2 Optica TKL Black USB Black">
+                <div>
+                    <p class="product-name">Клавіатура Hator Rockfall 2 Optica TKL Black USB Black (HTK-730)</p>
+                    <p class="product-details">Ігрова TKL-клавіатура з оптичними перемикачами, RGB-підсвічуванням і USB-підключенням.</p>
+                </div>
+            </div>
+
+            <div class="image-bottom keyboard-item" tabindex="0" role="button" aria-label="Відкрити деталі клавіатури">
+                <img src="https://content.rozetka.com.ua/goods/images/big/397060344.jpg" alt="Клавіатура XTRIKE ME GK-987GBRUA сіро-чорна">
+                <div>
+                    <p class="product-name">Клавіатура ігрова механічна XTRIKE ME GK-987 UA 96 клавіш RGB USB сіро-чорна (GK-987GBRUA)</p>
+                    <p class="product-details">Механічна ігрова клавіатура з RGB-підсвічуванням, USB-підключенням і розкладкою на 96 клавіш.</p>
+                </div>
+            </div>
+
+            <div class="image-bottom keyboard-item" tabindex="0" role="button" aria-label="Відкрити деталі клавіатури">
+                <img src="https://keychron.in/wp-content/uploads/2021/04/Keychron-K2-hot-swappable-wireless-mechanical-keyboard-for-Mac-Windows-iOS-Gateron-switch-brown-with-type-C-RGB-white-backlight_1800x1800.jpg" alt="Механічна ігрова клавіатура Keychron K2">
+                <div>
+                    <p class="product-name">Механічна ігрова клавіатура Keychron K2</p>
+                    <p class="product-details">Компактна 75% клавіатура з механічними перемикачами, Bluetooth і білим підсвічуванням.</p>
+                </div>
+            </div>
+
+            <div class="image-bottom keyboard-item" tabindex="0" role="button" aria-label="Відкрити деталі клавіатури">
+                <img src="https://www.nexlanka.com/image/cache/catalog/logitech/logitech%20413/g413%203-500x633.png" alt="Механічна ігрова клавіатура Logitech G413 Carbon">
+                <div>
+                    <p class="product-name">Механічна ігрова клавіатура Logitech G413 Carbon</p>
+                    <p class="product-details">Повнорозмірна ігрова клавіатура з механічними перемикачами Romer-G, USB-портом і підсвічуванням.</p>
+                </div>
+            </div>
+
+            <div class="image-bottom keyboard-item" tabindex="0" role="button" aria-label="Відкрити деталі клавіатури">
+                <img src="https://mcc-jo.com/wp-content/uploads/2024/02/HyperX-ALLOY-ORIGINS-MECHANICAL-GAMING-KEYBOARD.jpg" alt="Механічна ігрова клавіатура HyperX Alloy Origins">
+                <div>
+                    <p class="product-name">Механічна ігрова клавіатура HyperX Alloy Origins</p>
+                    <p class="product-details">Міцна алюмінієва клавіатура з перемикачами HyperX, RGB-підсвічуванням і знімним USB-C кабелем.</p>
+                </div>
+            </div>
+
+            <div class="image-bottom keyboard-item" tabindex="0" role="button" aria-label="Відкрити деталі клавіатури">
+                <img src="https://m.media-amazon.com/images/I/71OAwYenQUL._AC_.jpg" alt="Механічна ігрова клавіатура Razer BlackWidow V3">
+                <div>
+                    <p class="product-name">Механічна ігрова клавіатура Razer BlackWidow V3</p>
+                    <p class="product-details">Ігрова клавіатура з механічними перемикачами Razer Green, RGB-підсвічуванням і цифровим блоком.</p>
+                </div>
+            </div>
+
+            <div class="image-bottom keyboard-item" tabindex="0" role="button" aria-label="Відкрити деталі клавіатури">
+                <img src="https://m.media-amazon.com/images/I/71cngLX2xuL.jpg" alt="Механічна ігрова клавіатура Redragon K552 Kumara">
+                <div>
+                    <p class="product-name">Механічна ігрова клавіатура Redragon K552 Kumara</p>
+                    <p class="product-details">Компактна TKL-клавіатура з механічними перемикачами Outemu, RGB-підсвічуванням і USB-підключенням.</p>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <div id="product-modal" class="product-modal" hidden>
+        <div class="product-modal__content" role="dialog" aria-modal="true" aria-labelledby="modal-product-name">
+            <button class="product-modal__close" type="button" aria-label="Закрити деталі">&times;</button>
+            <img id="modal-product-image" class="product-modal__image" src="" alt="">
+            <div class="product-modal__info">
+                <h2 id="modal-product-name"></h2>
+                <p id="modal-product-details"></p>
+                    <p id="modal-product-extra" class="product-modal__extra"></p>
+            </div>
+        </div>
+    </div>
+
+    <section id="mice" class="site-view product-section" data-view="mice">
+        <h2>Ігрові миші</h2>
+        <div class="product-grid">
+            <article class="image-bottom product-card" tabindex="0" role="button" aria-label="Відкрити деталі Logitech G502 HERO">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Logitech%20G502%20Hero.jpg" alt="Ігрова миша Logitech G502 HERO">
+                <div>
+                    <p class="product-name">Ігрова миша Logitech G502 HERO</p>
+                    <p class="product-details">Провідна ергономічна миша з сенсором HERO 25K, 11 програмованими кнопками та RGB-підсвічуванням.</p>
+                </div>
+            </article>
+
+            <article class="image-bottom product-card" tabindex="0" role="button" aria-label="Відкрити деталі Razer DeathAdder">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Razer%20Lancehead%20and%20Deathadder%201%202018-10-04.jpg" alt="Ігрова миша Razer DeathAdder">
+                <div>
+                    <p class="product-name">Ігрова миша Razer DeathAdder</p>
+                    <p class="product-details">Точна дротова миша з оптичним сенсором 16 000 DPI, 7 програмованими кнопками та зручною формою.</p>
+                </div>
+            </article>
+
+            <article class="image-bottom product-card" tabindex="0" role="button" aria-label="Відкрити деталі Razer Abyssus">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Razer%20abyssus%20gaming%20mouse%20.jpg" alt="Ігрова миша Razer Abyssus">
+                <div><p class="product-name">Ігрова миша Razer Abyssus</p><p class="product-details">Легка дротова миша з оптичним сенсором і симетричною формою для точного керування в іграх.</p></div>
+            </article>
+            <article class="image-bottom product-card" tabindex="0" role="button" aria-label="Відкрити деталі Razer Abyssus V2">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Razer%20Abyssus%20v2%201%202017-03-13.jpg" alt="Ігрова миша Razer Abyssus V2">
+                <div><p class="product-name">Ігрова миша Razer Abyssus V2</p><p class="product-details">Симетрична ігрова миша з оптичним сенсором, швидким відгуком і мінімалістичним корпусом.</p></div>
+            </article>
+            <article class="image-bottom product-card" tabindex="0" role="button" aria-label="Відкрити деталі Razer Copperhead">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Razer%20Copperhead%20%28479122565%29.jpg" alt="Ігрова миша Razer Copperhead">
+                <div><p class="product-name">Ігрова миша Razer Copperhead</p><p class="product-details">Провідна ігрова миша з точним сенсором і ергономічною формою для швидких рухів.</p></div>
+            </article>
+            <article class="image-bottom product-card" tabindex="0" role="button" aria-label="Відкрити деталі Razer Diamondback">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Razer%20Diamondback%20Plasma.jpg" alt="Ігрова миша Razer Diamondback">
+                <div><p class="product-name">Ігрова миша Razer Diamondback</p><p class="product-details">Точна симетрична миша з лазерним сенсором і яскравим дизайном для динамічних ігор.</p></div>
+            </article>
+            <article class="image-bottom product-card" tabindex="0" role="button" aria-label="Відкрити деталі Razer Imperator">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Razer%20Imperator.JPG" alt="Ігрова миша Razer Imperator">
+                <div><p class="product-name">Ігрова миша Razer Imperator</p><p class="product-details">Ергономічна права миша з точним сенсором і налаштовуваними кнопками для ігор.</p></div>
+            </article>
+            <article class="image-bottom product-card" tabindex="0" role="button" aria-label="Відкрити деталі Razer Mamba">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Razer%20Mamba%201%202017-01-01.jpg" alt="Ігрова миша Razer Mamba">
+                <div><p class="product-name">Ігрова миша Razer Mamba</p><p class="product-details">Бездротова ігрова миша з ергономічним корпусом, точним сенсором і швидким відгуком.</p></div>
+            </article>
+            <article class="image-bottom product-card" tabindex="0" role="button" aria-label="Відкрити деталі Hoco GM29">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hoco-gm29-wireless-1.jpg" alt="Бездротова ігрова миша Hoco GM29">
+                <div><p class="product-name">Бездротова ігрова миша Hoco GM29</p><p class="product-details">Компактна бездротова миша з оптичним сенсором і зручним корпусом для роботи та ігор.</p></div>
+            </article>
+            <article class="image-bottom product-card" tabindex="0" role="button" aria-label="Відкрити деталі SYBERIA GM-680L">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Simli%20o%27yin%20sichqonchasi%20SYBERIA%20GM-680L.jpg" alt="Ігрова миша SYBERIA GM-680L">
+                <div><p class="product-name">Ігрова миша SYBERIA GM-680L</p><p class="product-details">Ігрова миша з підсвічуванням, точним сенсором і дротовим підключенням через USB.</p></div>
+            </article>
+            <article class="image-bottom product-card" tabindex="0" role="button" aria-label="Відкрити деталі Logitech MX1000">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/8/81/RatonLasser_inalambrico.jpg" alt="Бездротова миша Logitech MX1000">
+                <div><p class="product-name">Бездротова миша Logitech MX1000</p><p class="product-details">Бездротова лазерна миша з ергономічною формою та плавним керуванням курсором.</p></div>
+            </article>
+            <article class="image-bottom product-card" tabindex="0" role="button" aria-label="Відкрити деталі Razer Naga">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Razer%20Mamba%201%202017-01-01.jpg" alt="Ігрова миша Razer Mamba">
+                <div><p class="product-name">Ігрова миша Razer Mamba</p><p class="product-details">Ігрова миша з великою кількістю програмованих кнопок для MMO та швидкого доступу до команд.</p></div>
+            </article>
+        </div>
+    </section>
+
+    <section id="headphones" class="site-view product-section" data-view="headphones">
+        <h2>Ігрові навушники</h2>
+        <div class="product-grid">
+            <article class="image-bottom product-card" tabindex="0" role="button" aria-label="Відкрити деталі Afterglow AGU.1 Wireless"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Afterglow%20AGU.1%20Wireless%20Headphones.jpg" alt="Ігрові навушники Afterglow AGU.1 Wireless"><div><p class="product-name">Ігрові навушники Afterglow AGU.1 Wireless</p><p class="product-details">Бездротова гарнітура з мікрофоном і комфортними амбушурами для ігор.</p></div></article>
+            <article class="image-bottom product-card" tabindex="0" role="button" aria-label="Відкрити деталі Mars Gaming"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cascos%20Mars%20Gaming.jpg" alt="Ігрові навушники Mars Gaming"><div><p class="product-name">Ігрові навушники Mars Gaming</p><p class="product-details">Повнорозмірна гарнітура з мікрофоном і об'ємним звуком для ігор.</p></div></article>
+            <article class="image-bottom product-card" tabindex="0" role="button" aria-label="Відкрити деталі ELECOM HS-ARMA100WH"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/ELECOM---HS-ARMA100WH%2001.jpg" alt="Ігрові навушники ELECOM HS-ARMA100WH"><div><p class="product-name">Ігрові навушники ELECOM HS-ARMA100WH</p><p class="product-details">Дротова гарнітура з м'якими амбушурами та вбудованим мікрофоном.</p></div></article>
+            <article class="image-bottom product-card" tabindex="0" role="button" aria-label="Відкрити деталі Avell Fusion"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Headset%20Sem%20Fio%20Avell%20Fusion.png" alt="Бездротові ігрові навушники Avell Fusion"><div><p class="product-name">Бездротові ігрові навушники Avell Fusion</p><p class="product-details">Бездротова гарнітура з мікрофоном і зручним оголів'ям для тривалих ігрових сесій.</p></div></article>
+            <article class="image-bottom product-card" tabindex="0" role="button" aria-label="Відкрити деталі Qcyber Dragon"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Qcyber%20Dragon.jpg" alt="Ігрові навушники Qcyber Dragon"><div><p class="product-name">Ігрові навушники Qcyber Dragon</p><p class="product-details">Ігрова гарнітура з мікрофоном, стереозвуком і м'якими амбушурами.</p></div></article>
+            <article class="image-bottom product-card" tabindex="0" role="button" aria-label="Відкрити деталі Corsair Void Pro"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/ST100VoidPro.jpg" alt="Ігрові навушники Corsair Void Pro"><div><p class="product-name">Ігрові навушники Corsair Void Pro</p><p class="product-details">Комфортна ігрова гарнітура з мікрофоном і чистим просторовим звуком.</p></div></article>
+            <article class="image-bottom product-card" tabindex="0" role="button" aria-label="Відкрити деталі Tritton"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tritton.jpg" alt="Ігрові навушники Tritton"><div><p class="product-name">Ігрові навушники Tritton</p><p class="product-details">Повнорозмірна гарнітура з мікрофоном для командного спілкування під час гри.</p></div></article>
+            <article class="image-bottom product-card" tabindex="0" role="button" aria-label="Відкрити деталі PS4 Headset"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/PS4-Headset.jpg" alt="Ігрові навушники PS4 Headset"><div><p class="product-name">Ігрові навушники PS4 Headset</p><p class="product-details">Гарнітура для консолі з мікрофоном, регулятором гучності та стереозвуком.</p></div></article>
+            <article class="image-bottom product-card" tabindex="0" role="button" aria-label="Відкрити деталі Avell Fusion Wireless"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Auriculares%20gamer.jpg" alt="Ігрові навушники Avell Fusion Wireless"><div><p class="product-name">Ігрові навушники Avell Fusion Wireless</p><p class="product-details">Бездротова гарнітура з м'якими амбушурами та мікрофоном для ігор.</p></div></article>
+            <article class="image-bottom product-card" tabindex="0" role="button" aria-label="Відкрити деталі Gaming Headset"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/%D0%98%D0%B3%D1%80%D0%BE%D0%B2%D1%8B%D0%B5%20%D0%BD%D0%B0%D1%83%D1%88%D0%BD%D0%B8%D0%BA%D0%B8.jpg" alt="Ігрова гарнітура Gaming Headset"><div><p class="product-name">Ігрова гарнітура Gaming Headset</p><p class="product-details">Гарнітура з мікрофоном і стереозвуком для ігор та голосового чату.</p></div></article>
+        </div>
+    </section>
+
+    <section id="about" class="site-view product-section" data-view="about">
+        <h2>Про сайт</h2>
+        <p class="empty-section">Каталог периферійних пристроїв для ігор і роботи.</p>
+    </section>
+
+    <footer id="about-site" class="site-footer">
+        <p>Сайт створив: <strong>Віталій Матенко</strong></p>
+        <a href="tel:+380678905526">+380 67 890 55 26</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
